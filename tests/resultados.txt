@@ -1,0 +1,15 @@
+OK 74 luces únicas
+OK 17 circuitos
+OK partición completa
+OK costes
+OK dados
+OK operaciones
+OK colores
+OK primos
+OK parejas
+OK objetivos vacíos
+OK objetivos completos
+OK objetivo 09 energizado
+OK ronda adicional
+OK puntuación excluyente
+14 pruebas superadas
